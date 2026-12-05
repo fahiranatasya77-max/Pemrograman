@@ -36,7 +36,7 @@ func CetakData(data interface{}) {
 }
 
 func main() {
-	m := Manusia{Nama: "Andi"}
+	m := Manusia{Nama: "Fahira"}
 	r := Robot{Kode: "RX-01"}
 
 	// Keduanya bisa masuk ke fungsi Gerakkan() karena sama-sama punya method Jalan()
